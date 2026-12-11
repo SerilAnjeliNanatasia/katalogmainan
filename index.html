@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Benda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="katalog-container">
+        <!-- Tempat Logo di Paling Atas Sendiri -->
+        <div class="logo-container">
+            <img src="img/ToyLand Kids’ Toy Badge.png" alt="Logo Perusahaan/Instansi" id="logoImg">
+            <span>Katalog mainan anak</span>
+        </div>
+
+         <div style="text-align: center; margin: 30px 0;">
+    <a href="https://instagram.com/jelitarchive_s" target="_blank" class="ig-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>@s0errr</span>
+    </a>
+</div>
+
+        <header>
+            <h1>Katalog mainan anak</h1>
+            <p>mainan yang sangat disukai anak kecil ataupun remaja mainan yang kekinian serta ga ketinggalan jaman.</p>
+        </header>
+
+        <!-- Grid 3x3 untuk 9 Foto -->
+        <div class="catalog-grid" id="catalogGrid">
+            <div class="grid-item photo-box" data-id="1">
+                <img src="img/lego 1.jpg" alt="Benda 1">
+                <p>Lego Technic / Speed Champions</p>
+            </div>
+            <div class="grid-item photo-box" data-id="2">
+                <img src="img/lego 2.jpg" alt="Benda 2">
+                <p>Lego City</p>
+            </div>
+            <div class="grid-item photo-box" data-id="3">
+                <img src="img/lego 3.jpg" alt="Benda 3">
+                <p>Lego Creator</p>
+            </div>
+            <div class="grid-item photo-box" data-id="4">
+                <img src="img/mainan 2.jpg" alt="Benda 4">
+                <p>Kitchen Set Hijau Modern</p>
+            </div>
+            <div class="grid-item photo-box" data-id="5">
+                <img src="img/mainan 3.jpg" alt="Benda 5">
+                <p>Kitchen Set Portable (Koper Lipat)</p>
+            </div>
+            <div class="grid-item photo-box" data-id="6">
+                <img src="img/masakan 1.jpg" alt="Benda 6">
+                <p>Kitchen Set Pink / Home Kitchen Deluxe</p>
+            </div>
+            <div class="grid-item photo-box" data-id="7">
+                <img src="img/play-doh 1.jpg" alt="Benda 7">
+                <p>Play-Doh Set Aneka Warna & Alat Cetak</p>
+            </div>
+            <div class="grid-item photo-box" data-id="8">
+                <img src="img/play-doh 2.jpg" alt="Benda 8">
+                <p>Play-Doh 3-Pack Colorful</p>
+            </div>
+            <div class="grid-item photo-box" data-id="9">
+                <img src="img/play-doh 3.jpg" alt="Benda 9">
+                <p>Play-Doh Set Fantasi / Unicorn</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal / Pop-up Keterangan -->
+    <div class="modal" id="detailModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <img id="modalImg" src="" alt="Detail Benda">
+            <h2 id="modalTitle">Judul Benda</h2>
+            <p id="modalDescription">Keterangan lengkap mengenai benda ini akan muncul di sini.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
